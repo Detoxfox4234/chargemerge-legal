@@ -847,8 +847,16 @@ body {
   font-size: 1.375rem;
 }
 
+/* Gleicher Abstand über und unter dem Hinweis, egal was davor oder danach steht */
+.page-shell main > .hero-card:has(+ .guide-notice) {
+  margin-bottom: 1.5rem;
+}
+
+.page-shell main > .guide-notice {
+  margin-block: 1.5rem;
+}
+
 .guide-notice {
-  margin-top: 1rem;
   border-color: color-mix(in srgb, var(--accent) 45%, var(--border-card));
   background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 9%, var(--bg-surface-top)) 0%, var(--bg-surface-bottom) 100%);
 }
