@@ -864,3 +864,12 @@ body {
 .guide-disclaimer-card p {
   font-size: 0.875rem;
 }
+
+/* Markenhinweis unter dem Seitenfuß (Hilfe, Ratgeber, Impressum) */
+.legal-note {
+  margin: 1.5rem 0 0;
+  max-width: 80ch;
+  font-size: 0.75rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
