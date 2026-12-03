@@ -678,3 +678,19 @@ section[id] {
 .has-motion .lp-faq summary:hover {
   color: var(--accent-champagne);
 }
+
+/* Seitenanfang: drei Kernpunkte unter der Einleitung, Kacheln über dem Gerätebild */
+.lp-hero-checks {
+  margin: 1.4rem 0 0;
+  text-align: left;
+}
+
+.lp-hero-checks li:last-child {
+  margin-bottom: 0;
+}
+
+.lp-hero .lp-facts {
+  width: 100%;
+  margin-top: 2.5rem;
+  text-align: left;
+}

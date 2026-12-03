@@ -23,7 +23,7 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="stylesheet" href="styles.css?v=10">
-  <link rel="stylesheet" href="landing.css?v=10">
+  <link rel="stylesheet" href="landing.css?v=11">
   <script src="motion.js?v=8"></script>
   <script src="nav.js?v=8" defer></script>
   <script src="film.js?v=8" defer></script>
@@ -78,11 +78,16 @@
     <main>
       <!-- ============ Hero ============ -->
       <section class="lp-hero" aria-labelledby="hero-title">
-        <span class="glass-badge">iPhone · iPad · Mac</span>
-        <h1 id="hero-title" class="lp-hero-title">Alle Ladeanbieter. <strong>Eine Übersicht.</strong></h1>
+        <span class="eyebrow">Alle Ladeanbieter. Eine Übersicht.</span>
+        <h1 id="hero-title" class="lp-hero-title">Ladekosten einlesen <strong>statt abtippen.</strong></h1>
         <p class="lp-hero-lead">
-          Mehrere Ladekarten, ein paar Ladeabos und die Wallbox zuhause – jede Rechnung sieht anders aus und kommt zu einem anderen Zeitpunkt. ChargeMerge liest sie ein und zeigt dir in einer Übersicht, was du wo geladen und bezahlt hast und welcher Anbieter dich wie viel kostet. 100&nbsp;% lokal, ohne Konto, ohne Tracking.
+          ChargeMerge liest die Rechnungen deiner Ladekarten, Ladeabos und der Wallbox ein und zeigt dir, was du wo geladen und bezahlt hast.
         </p>
+        <ul class="lp-checks lp-hero-checks">
+          <li><strong>Beträge aus der Rechnung</strong> des Anbieters, keine Schätzwerte</li>
+          <li><strong>100&nbsp;% lokal:</strong> kein Konto, keine Cloud, kein Tracking</li>
+          <li><strong>PDF-Bericht und DATEV-Export</strong> für Arbeitgeber und Buchhaltung</li>
+        </ul>
         <div class="hero-actions">
           <!-- APP-STORE-LINK: Sobald die App im App Store verfügbar ist, dieses <span> durch
                <a class="btn-champagne btn-large" href="https://apps.apple.com/de/app/…">Laden im App Store</a> ersetzen
@@ -92,33 +97,34 @@
         </div>
         <p class="lp-hero-note">Kostenlos für 1 Fahrzeug · iOS&nbsp;17+, iPadOS&nbsp;17+ und macOS&nbsp;14+</p>
 
+        <ul class="lp-facts" aria-label="ChargeMerge auf einen Blick">
+          <li class="spec-tile">
+            <span class="spec-label">Import</span>
+            <span class="spec-value">PDF &amp; CSV</span>
+            <span class="spec-detail">Einzel- und Sammelrechnungen sowie Wallbox-Exporte</span>
+          </li>
+          <li class="spec-tile">
+            <span class="spec-label">Datenhaltung</span>
+            <span class="spec-value">100 % lokal</span>
+            <span class="spec-detail">Kein Konto, keine Cloud-Pflicht, kein Tracking</span>
+          </li>
+          <li class="spec-tile">
+            <span class="spec-label">Steuer &amp; Buchhaltung</span>
+            <span class="spec-value">PDF &amp; DATEV</span>
+            <span class="spec-detail">DIN-A4-Aufstellung und EXTF-Buchungsstapel (SKR03 / SKR04) – ohne Gewähr, keine Steuerberatung</span>
+          </li>
+          <li class="spec-tile">
+            <span class="spec-label">Geräte</span>
+            <span class="spec-value">iPhone, iPad, Mac</span>
+            <span class="spec-detail">Ein Abo gilt auf allen drei Geräten</span>
+          </li>
+        </ul>
+
         <figure class="lp-hero-visual">
           <img src="assets/hero-geraete.webp" width="1500" height="733" alt="ChargeMerge auf iPhone, iPad, iMac und MacBook: Cockpit mit Ladekosten, Fahrleistung und Ladekarte" fetchpriority="high">
         </figure>
       </section>
 
-      <ul class="lp-facts" aria-label="ChargeMerge auf einen Blick">
-        <li class="spec-tile">
-          <span class="spec-label">Gebündelt</span>
-          <span class="spec-value">Alle Anbieter</span>
-          <span class="spec-detail">Ladekarten, Ladeabos und Wallbox in einer Übersicht</span>
-        </li>
-        <li class="spec-tile">
-          <span class="spec-label">Import</span>
-          <span class="spec-value">PDF &amp; CSV</span>
-          <span class="spec-detail">Einzel- und Sammelrechnungen sowie Wallbox-Exporte</span>
-        </li>
-        <li class="spec-tile">
-          <span class="spec-label">Datenhaltung</span>
-          <span class="spec-value">100 % lokal</span>
-          <span class="spec-detail">Kein Konto, keine Cloud-Pflicht, kein Tracking</span>
-        </li>
-        <li class="spec-tile">
-          <span class="spec-label">Steuer &amp; Buchhaltung</span>
-          <span class="spec-value">PDF &amp; DATEV</span>
-          <span class="spec-detail">DIN-A4-Aufstellung und EXTF-Buchungsstapel (SKR03 / SKR04) – ohne Gewähr, keine Steuerberatung</span>
-        </li>
-      </ul>
 
       <!-- ============ Film ============ -->
       <!-- Lädt erst beim Abspielen (preload="none"); ohne JavaScript greifen die normalen Bedienelemente. -->
