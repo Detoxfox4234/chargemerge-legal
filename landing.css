@@ -694,3 +694,50 @@ section[id] {
   margin-top: 2.5rem;
   text-align: left;
 }
+
+/* Seitenanfang: schmal untereinander (Text, Gerätebild, Kacheln), breit Text links und Gerätebild rechts */
+.lp-hero-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+@media (min-width: 64rem) {
+  .lp-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    align-items: center;
+    column-gap: 3rem;
+    text-align: left;
+  }
+
+  .lp-hero-text {
+    align-items: flex-start;
+  }
+
+  .lp-hero .hero-actions {
+    justify-content: flex-start;
+  }
+
+  .lp-hero .lp-hero-visual {
+    margin: 0;
+  }
+
+  .lp-hero .lp-facts {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Breite Ansicht: Knöpfe nebeneinander, sobald die Textspalte dafür reicht */
+@media (min-width: 64rem) {
+  .lp-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 2.5rem;
+  }
+
+  .lp-hero .btn-large {
+    padding-inline: 1rem;
+    font-size: 0.75rem;
+    white-space: nowrap;
+  }
+}
