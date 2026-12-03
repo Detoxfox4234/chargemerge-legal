@@ -186,6 +186,15 @@ section[id] {
   }
 }
 
+.lp-film-note {
+  max-width: 60rem;
+  margin: 0.75rem auto 0;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--text-muted);
+}
+
 /* ---------- Abschnitts-Überschriften ---------- */
 
 .lp-section {

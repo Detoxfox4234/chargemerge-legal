@@ -23,7 +23,7 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="stylesheet" href="styles.css?v=9">
-  <link rel="stylesheet" href="landing.css?v=9">
+  <link rel="stylesheet" href="landing.css?v=10">
   <script src="motion.js?v=8"></script>
   <script src="nav.js?v=8" defer></script>
   <script src="film.js?v=8" defer></script>
@@ -122,14 +122,16 @@
 
       <!-- ============ Film ============ -->
       <!-- Lädt erst beim Abspielen (preload="none"); ohne JavaScript greifen die normalen Bedienelemente. -->
-      <figure class="lp-film" aria-label="ChargeMerge-Film">
-        <video controls playsinline preload="none" width="1280" height="720" poster="assets/chargemerge-film-poster.jpg?v=2">
-          <source src="assets/chargemerge-film.mp4?v=2" type="video/mp4">
+      <!-- KI-Kennzeichnung nach Art. 50 KI-Verordnung: im Film durchgehend, im Vorschaubild und als Text darunter -->
+      <figure class="lp-film" aria-label="ChargeMerge-Film, mit KI erstellt" aria-describedby="film-ki-hinweis">
+        <video controls playsinline preload="none" width="1280" height="720" poster="assets/chargemerge-film-poster.jpg?v=3">
+          <source src="assets/chargemerge-film.mp4?v=3" type="video/mp4">
         </video>
         <button class="lp-film-play" type="button" aria-label="Video abspielen" hidden>
           <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M10 6.5v15l12-7.5z" fill="currentColor"/></svg>
         </button>
       </figure>
+      <p class="lp-film-note" id="film-ki-hinweis">Hinweis: Dieser Film wurde mit KI erstellt. Die gezeigte Person und die Szenen sind nicht echt.</p>
 
       <!-- ============ Funktionen ============ -->
       <section class="lp-section" id="funktionen" aria-labelledby="funktionen-title">
