@@ -72,12 +72,22 @@ section[id] {
   font-size: 0.8125rem;
 }
 
-.btn-champagne[aria-disabled="true"] {
-  cursor: default;
+/* Offizielles App-Store-Badge von Apple: unverändert, mind. 40 px hoch,
+   Freiraum ringsum mind. ein Viertel der Höhe (hier über gap der Knopfzeile). */
+.store-badge {
+  display: inline-flex;
+  border-radius: 0.5rem;
 }
 
-.btn-champagne[aria-disabled="true"]:hover {
-  filter: none;
+.store-badge img {
+  display: block;
+  block-size: 2.9rem;
+  inline-size: auto;
+}
+
+.store-badge:focus-visible {
+  outline: 2px solid #c8a97e;
+  outline-offset: 3px;
 }
 
 .lp-hero-note {
@@ -575,7 +585,7 @@ section[id] {
   border: 1px solid var(--border-card);
 }
 
-.lp-cta img {
+.lp-cta > img {
   width: 4.5rem;
   height: 4.5rem;
   border-radius: 1.05rem;
