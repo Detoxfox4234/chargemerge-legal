@@ -25,7 +25,7 @@
   <link rel="stylesheet" href="styles.css?v=10">
   <link rel="stylesheet" href="landing.css?v=13">
   <script src="motion.js?v=8"></script>
-  <script src="nav.js?v=8" defer></script>
+  <script src="nav.js?v=9" defer></script>
 
   <script type="application/ld+json">
 {
@@ -101,10 +101,11 @@
           <summary>Welche Anbieter werden erkannt?</summary>
           <p>ChargeMerge liest unter anderem PDF-Rechnungen von MB.CHARGE (Digital Charging Solutions), Electra, Audi charging, IONITY, Shell Recharge und Aral pulse. Rechnungen anderer Anbieter liest ein allgemeiner PDF-Leser, gescannte Belege werden per Texterkennung verarbeitet. Dazu kommt ein allgemeiner CSV-Import für Wallbox-Exporte. Weil Anbieter ihre Rechnungen und Exporte immer wieder ändern, können wir nicht zusagen, dass jede Datei erkannt wird; was erkannt wurde, siehst du vor dem Speichern in der Vorschau.</p>
         </details>
-        <details>
+        <details id="rechnung-nicht-erkannt">
           <summary>Eine Rechnung wird nicht oder falsch erkannt. Was tun?</summary>
           <p>Einzelne Werte korrigierst du direkt: Tippe auf den Ladevorgang und wähle „Bearbeiten“. Fehlt ein Ladevorgang ganz, kannst du ihn im Bereich „Laden“ über „Ladevorgang manuell erfassen“ nachtragen.</p>
-          <p>Damit wir den Anbieter künftig richtig erkennen, hilft uns eine Beispielrechnung sehr. Schick sie gern per <a class="inline-link" href="mailto:support@chargemerge.de?subject=ChargeMerge%20Rechnung%20wird%20nicht%20erkannt">E-Mail</a> – schwärze vorher gern Name, Adresse und Kundennummer.</p>
+          <p>Damit wir den Anbieter künftig richtig erkennen, hilft uns eine Beispielrechnung sehr. Schick sie gern per <a class="inline-link" href="mailto:support@chargemerge.de?subject=ChargeMerge%20Rechnung%20wird%20nicht%20erkannt">E-Mail</a> – schwärze vorher bitte Name, Adresse, Kennzeichen, Kunden- und Vertragsnummer.</p>
+          <p>Wichtig: Nur übermalte Stellen können in einer PDF weiter lesbar sein. Auf dem Mac öffnest du die Rechnung in der App „Vorschau“ und wählst „Werkzeuge → Schwärzen“, damit wird der Text dauerhaft entfernt. Arbeite dabei mit einer Kopie.</p>
         </details>
         <details>
           <summary>Ich habe eine Rechnung zweimal importiert.</summary>

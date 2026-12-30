@@ -25,3 +25,16 @@
     }
   });
 })();
+
+/* Direkt verlinkte Hilfefrage (z. B. hilfe.html#rechnung-nicht-erkannt) gleich aufklappen. */
+(() => {
+  const openLinkedQuestion = () => {
+    const id = location.hash.slice(1);
+    const target = id ? document.getElementById(id) : null;
+    if (!target || target.tagName !== "DETAILS") return;
+    target.open = true;
+    target.scrollIntoView({ behavior: "instant" });
+  };
+  window.addEventListener("hashchange", openLinkedQuestion);
+  openLinkedQuestion();
+})();
